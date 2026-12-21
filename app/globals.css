@@ -1,0 +1,32 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply bg-cream font-body text-ink antialiased;
+}
+
+@layer components {
+  .section {
+    @apply mx-auto w-full max-w-3xl px-6 py-16 text-center;
+  }
+  .section-title {
+    @apply mb-8 font-display text-3xl font-medium text-forest sm:text-4xl;
+  }
+  .btn {
+    @apply inline-flex items-center justify-center gap-2 rounded-full px-6 py-3 text-sm font-medium tracking-wide transition active:scale-95;
+  }
+  .btn-primary {
+    @apply btn bg-forest text-cream hover:bg-forest/90;
+  }
+  .btn-outline {
+    @apply btn border border-forest/40 text-forest hover:bg-forest hover:text-cream;
+  }
+  .card {
+    @apply rounded-2xl border border-rose/20 bg-white/70 p-6 shadow-sm backdrop-blur;
+  }
+}
